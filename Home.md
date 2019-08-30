@@ -1,3 +1,3 @@
 Welcome to the dotfiles wiki!
 
-[page2]
+[[page2]]
